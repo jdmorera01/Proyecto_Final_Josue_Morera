@@ -1,6 +1,6 @@
 # Opción B: Joyería Darling
 
-Diseño y Programación Web · Entrega: viernes 11 de diciembre de 2026. Tienda de joyería en colones costarricenses, sin backend, dependencias de ejecución ni pagos reales.
+· Diseño y Programación Web · 
 
 **Repositorio público de GitHub:** https://github.com/jdmorera01/Proyecto_Final_Josue_Morera
 
