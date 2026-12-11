@@ -1,0 +1,576 @@
+/* Catálogo: una columna en móvil; dos desde 560 px, tres desde 900 px y cuatro desde 1200 px. */
+/* Paleta, tipografías y margen lateral compartidos por todas las vistas. */
+:root {
+    --papel: #faf7f0;
+    --tinta: #29271f;
+    --arena: #e9e1d2;
+    --oliva: #414a38;
+    --cobre: #85482d;
+    --serif: Georgia, serif;
+    --sans: 'Segoe UI', sans-serif;
+    --margen: clamp(18px, 5vw, 76px);
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: var(--papel);
+    color: var(--tinta);
+    font: 1rem/1.55 var(--sans);
+}
+a {
+    color: inherit;
+    text-underline-offset: 0.24em;
+}
+button,
+input,
+select {
+    font: inherit;
+    color: inherit;
+}
+button,
+.primary,
+select,
+input:not([type='checkbox']) {
+    border: 1px solid var(--arena);
+    background: var(--papel);
+    padding: 0.55rem 0.85rem;
+}
+button,
+.primary {
+    cursor: pointer;
+}
+button:hover,
+a:hover {
+    color: var(--cobre);
+}
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+:focus-visible {
+    outline: 3px solid var(--cobre);
+    outline-offset: 2px;
+}
+/* El enlace para saltar la navegación aparece al recibir el foco del teclado. */
+.skip {
+    position: absolute;
+    top: -10em;
+}
+.skip:focus {
+    top: 0;
+    z-index: 4;
+    background: var(--papel);
+}
+header {
+    border-bottom: 1px solid var(--arena);
+}
+.mast,
+main,
+footer {
+    max-width: 1600px;
+    margin: auto;
+    padding-inline: var(--margen);
+}
+.mast {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    padding-block: 0.7rem;
+}
+.brand {
+    font: italic 2.65rem/0.95 var(--serif);
+    letter-spacing: -0.07em;
+    text-decoration: none;
+}
+.brand span {
+    display: block;
+    text-align: center;
+    font: 600 0.56rem/1.6 var(--sans);
+    letter-spacing: 0.33em;
+}
+nav,
+.tools,
+.controls,
+.bar,
+.collections,
+.heading,
+footer {
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+}
+nav a,
+.bag,
+.card,
+.collections a {
+    text-decoration: none;
+}
+nav a[aria-current='page'] {
+    text-decoration: underline;
+    text-underline-offset: 7px;
+}
+.tools {
+    margin-left: auto;
+    gap: 0.2rem;
+    font-size: 0.9rem;
+}
+.tools button {
+    border: 0;
+    max-width: 16ch;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.bag {
+    white-space: nowrap;
+}
+.bag b {
+    font-size: 0.8rem;
+    border-radius: 50%;
+    background: var(--arena);
+    padding: 0.12rem 0.45rem;
+}
+main {
+    min-height: 65vh;
+    padding-block: 1.4rem 4rem;
+}
+h1,
+h2,
+h3 {
+    font: normal 3.6rem/1.06 var(--serif);
+    margin: 0.35em 0;
+}
+h1 {
+    font-size: 3rem;
+}
+h2 {
+    font-size: 2rem;
+}
+h3 {
+    font-size: 1.55rem;
+}
+small,
+caption {
+    font: 600 0.7rem/1.5 var(--sans);
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--oliva);
+}
+.hero {
+    background: var(--arena);
+    display: grid;
+    grid-template-columns: 1fr;
+    min-height: 320px;
+}
+.intro {
+    padding: 1.8rem;
+    align-self: center;
+}
+.intro h1 {
+    font-size: 3.2rem;
+    letter-spacing: -0.055em;
+    margin: 0.25em 0;
+}
+.intro h1 em {
+    color: var(--oliva);
+    font-weight: 400;
+}
+.intro p {
+    max-width: 34ch;
+    margin: 1rem 0 1.6rem;
+}
+.primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 2rem;
+    background: var(--oliva);
+    color: var(--papel);
+    border-color: var(--oliva);
+    text-decoration: none;
+    padding: 0.8rem 1.3rem;
+}
+.primary:hover {
+    background: var(--tinta);
+    color: var(--papel);
+}
+.hero-photo {
+    height: 235px;
+    position: relative;
+    display: block;
+    overflow: hidden;
+}
+.hero-photo img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 60%;
+}
+.hero-photo span {
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    background: var(--papel);
+    padding: 0.3rem 0.8rem;
+    font: italic 1rem var(--serif);
+}
+.collections {
+    border-bottom: 1px solid var(--arena);
+    padding: 1rem 0;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.collections a {
+    font: italic 1.25rem var(--serif);
+}
+.heading {
+    gap: 0.35rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.heading a {
+    font-size: 0.92rem;
+}
+section + section,
+.collections + section {
+    margin-top: 2.7rem;
+}
+/* La misma cuadrícula organiza destacados, catálogo y recomendaciones. */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem 0.75rem;
+}
+.photo {
+    position: relative;
+}
+.photo img,
+.detail img {
+    width: 100%;
+    display: block;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+.photo span {
+    position: absolute;
+    top: 0.7rem;
+    left: 0.7rem;
+    background: var(--papel);
+    padding: 0.2rem 0.65rem;
+    font-size: 0.75rem;
+}
+.card small {
+    display: block;
+    margin-top: 0.8rem;
+}
+.card h3,
+.card p {
+    margin: 0.22rem 0;
+}
+.card del,
+.price del {
+    color: var(--cobre);
+    font-size: 0.9em;
+}
+.detail {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+.detail img {
+    max-height: 540px;
+}
+.price {
+    font-size: 1.45rem;
+}
+.detail input {
+    max-width: 6rem;
+}
+.bar,
+.line,
+.order,
+.summary {
+    border-block-end: 1px solid var(--arena);
+    padding: 1rem 0;
+}
+.bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+    margin: 0;
+    min-width: 0;
+    border: 0;
+    border-bottom: 1px solid var(--arena);
+    flex-wrap: wrap;
+}
+.line {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+.line > div:first-child {
+    flex: 1;
+    min-width: 140px;
+}
+.line h3,
+.line p {
+    margin: 0;
+}
+.controls {
+    gap: 0.5rem;
+}
+.summary {
+    max-width: none;
+    margin: 1.5rem 0 2rem auto;
+    background: var(--arena);
+    padding: 1.5rem;
+}
+.summary p {
+    display: flex;
+    justify-content: space-between;
+    margin: 0.4rem 0;
+}
+.order {
+    overflow-wrap: anywhere;
+}
+/* En pantallas estrechas se desplaza la tabla de inventario, no toda la página. */
+.scroll {
+    max-width: 100%;
+    overflow: auto;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    text-align: left;
+}
+caption {
+    text-align: left;
+    padding: 1rem 0;
+}
+td,
+th {
+    padding: 0.65rem;
+    border-bottom: 1px solid var(--arena);
+}
+td button {
+    margin: 0.15rem;
+}
+dialog {
+    background: var(--papel);
+    color: var(--tinta);
+    border: 1px solid var(--arena);
+    padding: 2rem;
+    width: min(440px, 94vw);
+    max-height: 90vh;
+}
+dialog::backdrop {
+    background: rgb(from var(--tinta) r g b / 0.55);
+}
+dialog h2 {
+    font-size: 2rem;
+    margin-top: 0;
+}
+.close {
+    float: right;
+    border: 0;
+    padding: 0 0.4rem;
+    font-size: 1.4rem;
+}
+dialog form {
+    margin: 1rem 0;
+}
+dialog label {
+    display: grid;
+    gap: 0.15rem;
+}
+dialog input,
+dialog select {
+    width: 100%;
+}
+.error {
+    display: block;
+    color: var(--cobre);
+    font-size: 0.88rem;
+    margin-bottom: 0.55rem;
+}
+[aria-invalid='true'] {
+    border-color: var(--cobre) !important;
+}
+#aviso {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+#aviso:not(:empty) {
+    padding: 0.7rem var(--margen);
+    background: var(--oliva);
+    color: var(--papel);
+}
+footer {
+    justify-content: space-between;
+    padding-block: 2rem;
+    border-top: 1px solid var(--arena);
+}
+footer .brand {
+    font-size: 2rem;
+}
+.bag-icon {
+    position: relative;
+    display: none;
+    width: 0.85em;
+    height: 0.8em;
+    border: 1px solid currentColor;
+    margin-right: 0.15em;
+}
+.bag-icon::before {
+    content: '';
+    position: absolute;
+    left: 20%;
+    right: 20%;
+    top: -0.38em;
+    height: 0.4em;
+    border: 1px solid currentColor;
+    border-radius: 50% 50% 0 0;
+}
+
+.historia,
+.consulta {
+    max-width: 60ch;
+}
+.consulta label {
+    display: grid;
+    gap: 0.3rem;
+}
+.consulta textarea {
+    font: inherit;
+    color: inherit;
+    padding: 0.7rem;
+    border: 1px solid var(--arena);
+    background: var(--papel);
+    resize: vertical;
+}
+
+nav {
+    order: 3;
+    width: 100%;
+    border-top: 1px solid var(--arena);
+    padding-top: 0.5rem;
+}
+.intro h1 br {
+    display: none;
+}
+.card h3 {
+    font-size: 1.18rem;
+}
+.collections small {
+    width: 100%;
+}
+/* Se amplía la distribución de móvil a escritorio sin cambiar el orden del contenido. */
+@media (min-width: 560px) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+    .hero {
+        grid-template-columns: 1fr 1.1fr;
+    }
+    .detail {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .hero-photo {
+        height: auto;
+    }
+    .intro {
+        padding: 1.6rem;
+    }
+    .intro h1 br {
+        display: initial;
+    }
+    .intro h1 {
+        font-size: 3.7rem;
+    }
+    .card h3 {
+        font-size: 1.55rem;
+    }
+    .collections {
+        gap: 2.2rem;
+    }
+    .collections small {
+        width: auto;
+    }
+    .heading,
+    .bar {
+        gap: 1.4rem;
+    }
+    h2 {
+        font-size: 2.65rem;
+    }
+    main {
+        padding-top: 2.6rem;
+    }
+    .line,
+    .tools {
+        gap: 1rem;
+    }
+    .tools {
+        font-size: 1rem;
+    }
+    .summary {
+        max-width: 440px;
+    }
+    .bar {
+        align-items: center;
+        flex-direction: row;
+    }
+    .bag-icon {
+        display: inline-block;
+    }
+}
+@media (min-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .mast {
+        flex-wrap: nowrap;
+        gap: 2rem;
+        padding-block: 0;
+    }
+    nav {
+        order: 0;
+        width: auto;
+        border: 0;
+        padding: 0;
+    }
+    .hero {
+        min-height: 370px;
+    }
+    .intro {
+        padding: clamp(28px, 4.5vw, 78px);
+    }
+    .intro h1 {
+        font-size: clamp(3.6rem, 6.3vw, 7rem);
+    }
+    .detail {
+        gap: 5vw;
+    }
+    h1 {
+        font-size: 3.6rem;
+    }
+}
+@media (min-width: 1200px) {
+    .grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .mast {
+        gap: 3rem;
+    }
+    .hero {
+        min-height: 410px;
+    }
+}
