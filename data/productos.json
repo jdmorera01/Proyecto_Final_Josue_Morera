@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nombre": "Medallón Sol",
+    "precio": 42000,
+    "precioOferta": 36000,
+    "stock": 5,
+    "coleccion": "Áurea",
+    "imagen": "img/pieza-1.jpg",
+    "descripcion": "Un sol en relieve cuelga de una cadena fina con acabado dorado."
+  },
+  {
+    "id": 2,
+    "nombre": "Argollas Alba",
+    "precio": 32000,
+    "precioOferta": null,
+    "stock": 8,
+    "coleccion": "Áurea",
+    "imagen": "img/pieza-2.jpg",
+    "descripcion": "Dos pliegues de metal pulido dan movimiento a estas argollas."
+  },
+  {
+    "id": 3,
+    "nombre": "Anillo Duna",
+    "precio": 28500,
+    "precioOferta": null,
+    "stock": 3,
+    "coleccion": "Áurea",
+    "imagen": "img/pieza-3.jpg",
+    "descripcion": "Banda de textura martillada que refleja la luz en pequeñas facetas."
+  },
+  {
+    "id": 4,
+    "nombre": "Pulsera Hilo",
+    "precio": 24000,
+    "precioOferta": null,
+    "stock": 0,
+    "coleccion": "Áurea",
+    "imagen": "img/pieza-4.jpg",
+    "descripcion": "Eslabones ovalados se unen en una cadena ligera y ajustable."
+  },
+  {
+    "id": 5,
+    "nombre": "Collar Nácar",
+    "precio": 39000,
+    "precioOferta": 33000,
+    "stock": 6,
+    "coleccion": "Nácar",
+    "imagen": "img/pieza-5.jpg",
+    "descripcion": "Una perla en forma de gota suspendida de una cadena dorada."
+  },
+  {
+    "id": 6,
+    "nombre": "Aretes Rocío",
+    "precio": 21500,
+    "precioOferta": null,
+    "stock": 12,
+    "coleccion": "Nácar",
+    "imagen": "img/pieza-6.jpg",
+    "descripcion": "Perlas redondas con un discreto engaste de tono cálido."
+  },
+  {
+    "id": 7,
+    "nombre": "Pulsera Marea",
+    "precio": 31000,
+    "precioOferta": null,
+    "stock": 4,
+    "coleccion": "Nácar",
+    "imagen": "img/pieza-7.jpg",
+    "descripcion": "Perlas irregulares rodean la muñeca con un suave brillo nacarado."
+  },
+  {
+    "id": 8,
+    "nombre": "Anillo Luna",
+    "precio": 35000,
+    "precioOferta": null,
+    "stock": 2,
+    "coleccion": "Nácar",
+    "imagen": "img/pieza-8.jpg",
+    "descripcion": "Una banda ondulada enmarca una perla de acabado satinado."
+  },
+  {
+    "id": 9,
+    "nombre": "Collar Jardín",
+    "precio": 48000,
+    "precioOferta": 41000,
+    "stock": 5,
+    "coleccion": "Jardín",
+    "imagen": "img/pieza-9.jpg",
+    "descripcion": "Un cristal verde rectangular destaca sobre una cadena fina."
+  },
+  {
+    "id": 10,
+    "nombre": "Aretes Oliva",
+    "precio": 26000,
+    "precioOferta": null,
+    "stock": 0,
+    "coleccion": "Jardín",
+    "imagen": "img/pieza-10.jpg",
+    "descripcion": "Dos cristales de corte rectangular con engastes de cuatro puntas."
+  },
+  {
+    "id": 11,
+    "nombre": "Anillo Selva",
+    "precio": 45000,
+    "precioOferta": null,
+    "stock": 3,
+    "coleccion": "Jardín",
+    "imagen": "img/pieza-11.jpg",
+    "descripcion": "Un cristal verde intenso corona una banda pulida."
+  },
+  {
+    "id": 12,
+    "nombre": "Pulsera Botánica",
+    "precio": 33000,
+    "precioOferta": 29000,
+    "stock": 7,
+    "coleccion": "Jardín",
+    "imagen": "img/pieza-12.jpg",
+    "descripcion": "Cristales verdes en miniatura cuelgan de una cadena de eslabones."
+  }
+]
